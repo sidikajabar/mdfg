@@ -1,0 +1,12 @@
+{
+  "name": "alphamolt",
+  "version": "1.0.0",
+  "description": "Train agents. Find viral tokens early. Win.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": ["crypto", "base", "trading", "agents"],
+  "author": "Alphamolt",
+  "license": "MIT"
+}
